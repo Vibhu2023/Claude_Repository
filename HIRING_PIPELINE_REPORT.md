@@ -1,4 +1,23 @@
 # Moolchand Healthcare Group - Hiring Pipeline Report
+
+> ## Daily Status Check — December 1, 2026
+> **Data freshness: STALE.** The detailed pipeline below was last updated **May 19, 2026** (6+ months ago).
+> A scan of Gmail and Google Drive (last 60 days) found **no candidate-level updates** for the open roles
+> (Finance, RPA, Chief Digital Revenue Officer). No hiring tracker exists in Drive.
+>
+> **Hires confirmed since May (from GIST recruitment invoices):**
+> | Date | Role | Candidate | Source |
+> |------|------|-----------|--------|
+> | Aug 13, 2026 | LLM Engineer | Rohan Verma | GIST invoice #021 |
+> | Sep 18, 2026 | Nursing Superintendent | (name not in email) | GIST invoice #027 |
+>
+> **Still unknown:** outcome of Rahul Madaan (Finance), Kuwarjeet Sidana (DRO), Kamal and Anshul Vashisth (RPA),
+> and whether Jatin Sachdeva joined on June 18. Both GIST invoices are still unread in the inbox.
+>
+> **Needed to keep this report current:** a live source of candidate status (a shared tracker sheet, or GIST/HR status emails).
+
+---
+
 **Generated:** May 19, 2026  
 **Hiring Manager:** Vibhu Talwar  
 **Total Candidates:** 27
