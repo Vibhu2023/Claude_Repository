@@ -279,3 +279,27 @@ July 2026    → Kamal + Anshul expected start (RPA)
 **Last Updated:** May 19, 2026  
 **Next Review:** May 26, 2026 (Post-primary outreach)  
 **Report Generated For:** Vibhu Talwar, Hiring Manager
+
+---
+
+## Daily Status Check: December 4, 2026
+
+**Result:** I couldn't produce a current pipeline status. The candidate data above dates from May 19, 2026, and I found no newer source.
+
+Searched Gmail (last 30 days), Google Drive and Google Calendar (Nov 20 to Dec 12):
+- **No candidate activity in the last 30 days.** No emails, interview invites or offer/joining updates mention any candidate in this report.
+- **No pipeline tracker in Drive** that mentions these candidates or roles.
+- **No interviews on the calendar** in the window searched.
+
+Hiring signals found since the May 19 report:
+| Date | Item |
+|------|------|
+| May 27, 2026 | In-person discussion with Stuti Sardana (via Lagrange Point) |
+| Jun 29, 2026 | In-person discussion with Pankaj Goyal (via Lagrange Point) |
+| Aug 13, 2026 | GIST invoice for hiring an LLM Engineer: Rohan Verma (hired) |
+| Sep 2026 | Jashlok Prakash: to join Corporate Communications on or before Sep 25 (Letter of Intent) |
+| Sep 18, 2026 | GIST invoice for hiring a Nursing Superintendent (name not stated in the email) |
+
+**Still unconfirmed from the May plan:** Rahul Madaan (Finance), Kuwarjeet Sidana (DRO), Kamal and Anshul Vashisth (RPA), and whether Jatin Sachdeva joined on Jun 18.
+
+**Needed to resume daily updates:** a live pipeline source, such as a Google Sheet, ATS export or recruiter email thread, for this daily task to read.
