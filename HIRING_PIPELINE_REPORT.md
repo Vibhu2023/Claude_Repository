@@ -5,6 +5,30 @@
 
 ---
 
+## Daily Status Check — December 11, 2026
+
+**Result: No new candidate activity found. The pipeline below was last updated May 19, 2026, more than 6 months ago, so treat it as stale.**
+
+Sources checked: Gmail (last 60 days), Google Drive, Google Calendar (Nov 11 – Dec 25).
+
+| Signal | Finding |
+|--------|---------|
+| Emails about pipeline candidates (Rahul Madaan, Kuwarjeet Sidana, Kamal, Anshul Vashisth, Shahe Faisal, Jatin Sachdeva) | None in the last 60 days |
+| Interviews on the calendar | None scheduled (Nov 11 – Dec 25) |
+| Candidate tracker in Drive | None found |
+| Latest GIST activity | Sep 18, 2026: invoice for **Nursing Superintendent** hire (no name given) |
+| Earlier GIST activity | Aug 13, 2026: invoice for **LLM Engineer, Rohan Verma** (hired) |
+| Last DRO interview found | May 13, 2026: Digital Revenue Officer interview (invite from Hemant Kulasri, GIST) |
+
+**Open questions. The status of each is unconfirmed by any email or calendar record:**
+- Finance (FIN-001): did Rahul Madaan join? Did Jatin Sachdeva join on June 18?
+- RPA (RPA-001): were Kamal and Anshul hired? Is the role still open?
+- DRO (DRO-001): did Kuwarjeet Sidana join?
+
+**Action:** Share a current tracker, such as a Google Sheet or a GIST status email, so that daily updates can reflect real statuses.
+
+---
+
 ## Executive Summary
 
 | Metric | Status |
@@ -276,6 +300,6 @@ July 2026    → Kamal + Anshul expected start (RPA)
 
 ---
 
-**Last Updated:** May 19, 2026  
+**Last Updated:** December 11, 2026 (daily status check). Candidate details last verified May 19, 2026  
 **Next Review:** May 26, 2026 (Post-primary outreach)  
 **Report Generated For:** Vibhu Talwar, Hiring Manager
