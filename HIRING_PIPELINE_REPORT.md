@@ -1,4 +1,19 @@
 # Moolchand Healthcare Group - Hiring Pipeline Report
+
+> ## Daily Status Check - Dec 14, 2026
+> **Data freshness: STALE.** No pipeline updates found since May 19, 2026.
+> - Gmail: no emails mentioning the open candidates (Rahul Madaan, Kuwarjeet Sidana, Kamal, Anshul Vashisth, Shahe Faisal, Jatin Sachdeva) after May 13, 2026.
+> - Google Calendar: no interviews scheduled Nov 14 - Dec 28, 2026.
+> - Google Drive: no hiring/candidate tracker found.
+> - New signals from GIST Consulting invoices (outside this report's 3 roles):
+>   - Aug 13, 2026 - invoice for hiring **LLM Engineer, Rohan Verma** (hired)
+>   - Sep 18, 2026 - invoice for hiring **Nursing Superintendent** (hired; name not stated)
+> - No GIST invoices seen for Finance, RPA or DRO hires - outcomes for those roles are unconfirmed.
+>
+> **Action needed:** share the current tracker (sheet/email thread) or confirm outcomes for FIN-001, RPA-001, DRO-001 so this report can be updated daily.
+
+---
+
 **Generated:** May 19, 2026  
 **Hiring Manager:** Vibhu Talwar  
 **Total Candidates:** 27
